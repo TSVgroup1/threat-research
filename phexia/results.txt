@@ -1,0 +1,56 @@
+{
+  "A": {
+    "bytes": "372feb2ec8773faa99dbb3344a96146039f1b36a69b209ddcbb973ece861e273",
+    "parsed": "27ac9d593e447adb64d0bf0f7fe48ec5a8bc85c1d3d35928c85297f7ddd0388d",
+    "label": "example.invalid.A",
+    "argv": "ad270eee7500e8d6016765f7b011dea253c934e8f0481dee197a33f0f519fa71",
+    "unordered": "55a7d1bcb22c666ddd4eb4affccd9a24e40615c5042ece1595f2dcde33bc6069"
+  },
+  "B": {
+    "bytes": "7bbb58a688bc5b6f593fd295fe41e53f10352623f3071d40cc5c6ec6d8304ce6",
+    "parsed": "27ac9d593e447adb64d0bf0f7fe48ec5a8bc85c1d3d35928c85297f7ddd0388d",
+    "label": "example.invalid.A",
+    "argv": "ad270eee7500e8d6016765f7b011dea253c934e8f0481dee197a33f0f519fa71",
+    "unordered": "55a7d1bcb22c666ddd4eb4affccd9a24e40615c5042ece1595f2dcde33bc6069"
+  },
+  "C": {
+    "bytes": "4184aa6fe00dbbb16c68b9c5ad3f4db924031e52c9a4afcd6ff052550babd97c",
+    "parsed": "27ac9d593e447adb64d0bf0f7fe48ec5a8bc85c1d3d35928c85297f7ddd0388d",
+    "label": "example.invalid.A",
+    "argv": "ad270eee7500e8d6016765f7b011dea253c934e8f0481dee197a33f0f519fa71",
+    "unordered": "55a7d1bcb22c666ddd4eb4affccd9a24e40615c5042ece1595f2dcde33bc6069"
+  },
+  "D": {
+    "bytes": "eba601c169dde8d2b4df5d0a685fbc9e0f44436a8ae01036552d3837d17c4bdb",
+    "parsed": "f94ea9e7d48eba4deded03f2329966e00d4b2be1e0133904d1757263083ac203",
+    "label": "example.invalid.B",
+    "argv": "ad270eee7500e8d6016765f7b011dea253c934e8f0481dee197a33f0f519fa71",
+    "unordered": "55a7d1bcb22c666ddd4eb4affccd9a24e40615c5042ece1595f2dcde33bc6069"
+  },
+  "E": {
+    "bytes": "3ff16365786eee223cb102a12de02561739b8dcb4be4f070612766a234fcf0d5",
+    "parsed": "2c36be707b4826f1c8b6b7ea1da66d56314acaa66a18afbb41cfab0ce9c8547d",
+    "label": "example.invalid.A",
+    "argv": "23e2c8ed129891ae983600729c6be80cbfc9d28c29c6738c3a4ca345626a4575",
+    "unordered": "ce036609b7a2f7fe6561a902b76382830cad737dfa862511fa147eba568af91c"
+  },
+  "F": {
+    "bytes": "95e81ac9b3325dbce1b4361e86aae940c082896bbdf62e0dff0faa4f81d508eb",
+    "parsed": "c4654d36bafd663fe415ddb67507f0bf48d30bbccdbe92ed1ac7ea7d1b016c79",
+    "label": "example.invalid.A",
+    "argv": "ad270eee7500e8d6016765f7b011dea253c934e8f0481dee197a33f0f519fa71",
+    "unordered": "55a7d1bcb22c666ddd4eb4affccd9a24e40615c5042ece1595f2dcde33bc6069"
+  },
+  "G": {
+    "bytes": "622a33004230c37d40ae882dc85c4ac6e9758dfcc2a32862b0f034e54f1183f2",
+    "parsed": "fbf5d7e7d19427a7cc2f5ccc120b2a2651116dd0ae907e6dd8eef6f1182a17bb",
+    "label": "example.invalid.A",
+    "argv": "55a7d1bcb22c666ddd4eb4affccd9a24e40615c5042ece1595f2dcde33bc6069",
+    "unordered": "55a7d1bcb22c666ddd4eb4affccd9a24e40615c5042ece1595f2dcde33bc6069"
+  }
+}
+bytes 0 
+parsed 3 AB AC BC
+label 15 AB AC AE AF AG BC BE BF BG CE CF CG EF EG FG
+argv 10 AB AC AD AF BC BD BF CD CF DF
+unordered 15 AB AC AD AF AG BC BD BF BG CD CF CG DF DG FG

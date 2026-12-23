@@ -1,0 +1,10 @@
+type,value,context,source,scope
+polygon_contract,0xA3a603F8a454a9c905b4c579Bb72628F7C15C2A0,June 14 to October 22 2026 in endpoint study,WS,Lookup context only
+polygon_contract,0x3445fB8Df432320251f611e691fe6B0C6664C960,October 27 2026 in endpoint study,WS,Lookup context only
+domain,hf98x4d[.]site,Listed June 6 to 22 and polling observed through July 23 2026,MS + WS,Historical
+domain,dhsbdgs[.]icu,October 27 2026 cross-report match,AR + WS,Historical
+domain,smdh7[.]surf,June 5 2026 value V8,MS,Historical contract value
+ipv4,62.60.226[.]50,Observed archive upload attempt,WS,Historical
+path,~/tempFolderC,Safari staging directory,WS,Context required
+path,~/.passphrase,Potential credential material,WS,Restrict access to file content
+path,~/Library/LaunchAgents/,Standard user job location,WS + AR,Legitimate location never block

@@ -1,0 +1,7 @@
+volume,ref,parent,name,reason,source
+V,41,A,temp-A,OLD_NAME,REPLICATION
+V,41,A,note.txt,NEW_NAME,REPLICATION
+V,41,A,note.txt,CLOSE,NONE
+V,82,B,temp-B,OLD_NAME,REPLICATION
+V,82,B,note.txt,NEW_NAME,REPLICATION
+W,41,C,note.txt,CREATE,NONE
